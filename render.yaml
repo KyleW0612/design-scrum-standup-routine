@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: design-scrum-adapter
+    runtime: python
+    buildCommand: echo "no build needed"
+    startCommand: python adapter.py
+    envVars:
+      - key: ROUTINE_TOKEN
+        sync: false
